@@ -1,9 +1,9 @@
 module github.com/vincentbockaert/gmir
 
-go 1.24.4
+go 1.25.1
 
 require (
-	github.com/hashicorp/vault v1.20.4
+	github.com/hashicorp/vault v1.21.0
 	github.com/spf13/cobra v1.10.1
 )
 

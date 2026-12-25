@@ -3,7 +3,7 @@ module github.com/vincentbockaert/gmir
 go 1.25.3
 
 require (
-	github.com/hashicorp/vault v1.21.2
+	github.com/hashicorp/vault v1.21.4
 	github.com/spf13/cobra v1.10.2
 )
 
